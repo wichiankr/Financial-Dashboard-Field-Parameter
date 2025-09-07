@@ -1,0 +1,256 @@
+﻿AccountCode,AccountGroup,AccountGroupName,AccountName,AccountSubCategory
+100000,1,Assets,Account name 1,Cash and Cash Equivalents
+100001,1,Assets,Account name 2,Cash and Cash Equivalents
+100004,1,Assets,Account name 3,Cash and Cash Equivalents
+100005,1,Assets,Account name 4,Cash and Cash Equivalents
+100010,1,Assets,Account name 5,Cash and Cash Equivalents
+100011,1,Assets,Account name 6,Cash and Cash Equivalents
+100012,1,Assets,Account name 7,Cash and Cash Equivalents
+100013,1,Assets,Account name 8,Cash and Cash Equivalents
+100014,1,Assets,Account name 9,Cash and Cash Equivalents
+100015,1,Assets,Account name 10,Cash and Cash Equivalents
+100016,1,Assets,Account name 11,Cash and Cash Equivalents
+100017,1,Assets,Account name 12,Cash and Cash Equivalents
+100018,1,Assets,Account name 13,Cash and Cash Equivalents
+100019,1,Assets,Account name 14,Cash and Cash Equivalents
+100020,1,Assets,Account name 15,Cash and Cash Equivalents
+100021,1,Assets,Account name 16,Cash and Cash Equivalents
+100022,1,Assets,Account name 17,Cash and Cash Equivalents
+100023,1,Assets,Account name 18,Cash and Cash Equivalents
+100024,1,Assets,Account name 19,Cash and Cash Equivalents
+100025,1,Assets,Account name 20,Cash and Cash Equivalents
+100026,1,Assets,Account name 21,Cash and Cash Equivalents
+100027,1,Assets,Account name 22,Cash and Cash Equivalents
+100028,1,Assets,Account name 23,Cash and Cash Equivalents
+100029,1,Assets,Account name 24,Accounts Receivable
+100030,1,Assets,Account name 25,Cash and Cash Equivalents
+100031,1,Assets,Account name 26,Cash and Cash Equivalents
+100032,1,Assets,Account name 27,Cash and Cash Equivalents
+100033,1,Assets,Account name 28,Cash and Cash Equivalents
+100034,1,Assets,Account name 29,Cash and Cash Equivalents
+100036,1,Assets,Account name 30,Accounts Receivable
+100037,1,Assets,Account name 31,Accounts Receivable
+100038,1,Assets,Account name 32,Accounts Receivable
+100039,1,Assets,Account name 33,Accounts Receivable
+100040,1,Assets,Account name 34,Accounts Receivable
+100043,1,Assets,Account name 35,Accounts Receivable
+100046,1,Assets,Account name 36,Accounts Receivable
+100047,1,Assets,Account name 37,Accounts Receivable
+100050,1,Assets,Account name 38,Accounts Receivable
+100051,1,Assets,Account name 39,Inventory
+100052,1,Assets,Account name 40,Inventory
+100053,1,Assets,Account name 41,Inventory
+100054,1,Assets,Account name 42,Inventory
+100055,1,Assets,Account name 43,Inventory
+100056,1,Assets,Account name 44,Inventory
+100057,1,Assets,Account name 45,Inventory
+100058,1,Assets,Account name 46,Inventory
+100060,1,Assets,Account name 47,Non-Current Assets
+100061,1,Assets,Account name 48,Non-Current Assets
+100062,1,Assets,Account name 49,Non-Current Assets
+100063,1,Assets,Account name 50,Non-Current Assets
+100064,1,Assets,Account name 51,Non-Current Assets
+100065,1,Assets,Account name 52,Non-Current Assets
+100066,1,Assets,Account name 53,Non-Current Assets
+100067,1,Assets,Account name 54,Non-Current Assets
+100068,1,Assets,Account name 55,Non-Current Assets
+100069,1,Assets,Account name 56,Intangible Assets
+100070,1,Assets,Account name 57,Intangible Assets
+100071,1,Assets,Account name 58,Other Non-Current Assets
+100072,1,Assets,Account name 59,Other Non-Current Assets
+100073,1,Assets,Account name 60,Other Non-Current Assets
+100074,1,Assets,Account name 61,Non-Current Assets
+100075,1,Assets,Account name 62,Non-Current Assets
+100076,1,Assets,Account name 63,Non-Current Assets
+100077,1,Assets,Account name 64,Non-Current Assets
+100078,1,Assets,Account name 65,Intangible Assets
+100079,1,Assets,Account name 66,Other Non-Current Assets
+100080,1,Assets,Account name 67,Cash and Cash Equivalents
+100082,1,Assets,Account name 68,Accounts Receivable
+100083,1,Assets,Account name 69,Accounts Receivable
+100084,1,Assets,Account name 70,Accounts Receivable
+100085,1,Assets,Account name 71,Accounts Receivable
+100086,1,Assets,Account name 72,Accounts Receivable
+100087,1,Assets,Account name 73,Accounts Receivable
+100091,1,Assets,Account name 74,Prepaid Expenses and Other Current Assets
+100094,1,Assets,Account name 75,Prepaid Expenses and Other Current Assets
+100151,1,Assets,Account name 76,Inventory
+100152,1,Assets,Account name 77,Inventory
+100153,1,Assets,Account name 78,Inventory
+110002,1,Assets,Account name 79,Prepaid Expenses and Other Current Assets
+110003,1,Assets,Account name 80,Prepaid Expenses and Other Current Assets
+110004,1,Assets,Account name 81,Prepaid Expenses and Other Current Assets
+110010,1,Assets,Account name 82,Prepaid Expenses and Other Current Assets
+110013,1,Assets,Account name 83,Prepaid Expenses and Other Current Assets
+110014,1,Assets,Account name 84,Prepaid Expenses and Other Current Assets
+110015,1,Assets,Account name 85,Prepaid Expenses and Other Current Assets
+110016,1,Assets,Account name 86,Prepaid Expenses and Other Current Assets
+110017,1,Assets,Account name 87,Prepaid Expenses and Other Current Assets
+110018,1,Assets,Account name 88,Prepaid Expenses and Other Current Assets
+110020,1,Assets,Account name 89,Prepaid Expenses and Other Current Assets
+110021,1,Assets,Account name 90,Prepaid Expenses and Other Current Assets
+110023,1,Assets,Account name 91,Prepaid Expenses and Other Current Assets
+110024,1,Assets,Account name 92,Prepaid Expenses and Other Current Assets
+110025,1,Assets,Account name 93,Prepaid Expenses and Other Current Assets
+110026,1,Assets,Account name 94,Prepaid Expenses and Other Current Assets
+110051,1,Assets,Account name 95,Prepaid Expenses and Other Current Assets
+110052,1,Assets,Account name 96,Prepaid Expenses and Other Current Assets
+110053,1,Assets,Account name 97,Prepaid Expenses and Other Current Assets
+110054,1,Assets,Account name 98,Prepaid Expenses and Other Current Assets
+110055,1,Assets,Account name 99,Prepaid Expenses and Other Current Assets
+110056,1,Assets,Account name 100,Prepaid Expenses and Other Current Assets
+200001,2,Liabilities,Account name 101,Accounts Payable
+200002,2,Liabilities,Account name 102,Accounts Payable
+200003,2,Liabilities,Account name 103,Accounts Payable
+200004,2,Liabilities,Account name 104,Accounts Payable
+200005,2,Liabilities,Account name 105,Accounts Payable
+200006,2,Liabilities,Account name 106,Accounts Payable
+200007,2,Liabilities,Account name 107,Accounts Payable
+200008,2,Liabilities,Account name 108,Accounts Payable
+200009,2,Liabilities,Account name 109,Other Current Liabilities
+200010,2,Liabilities,Account name 110,Other Current Liabilities
+200011,2,Liabilities,Account name 111,Accounts Payable
+200012,2,Liabilities,Account name 112,Accounts Payable
+210001,2,Liabilities,Account name 113,Accrued Expenses and Taxes
+210002,2,Liabilities,Account name 114,Accrued Expenses and Taxes
+210003,2,Liabilities,Account name 115,Accrued Expenses and Taxes
+210004,2,Liabilities,Account name 116,Accrued Expenses and Taxes
+210005,2,Liabilities,Account name 117,Accrued Expenses and Taxes
+210006,2,Liabilities,Account name 118,Accrued Expenses and Taxes
+210007,2,Liabilities,Account name 119,Accrued Expenses and Taxes
+230001,2,Liabilities,Account name 120,Accrued Expenses and Taxes
+230003,2,Liabilities,Account name 121,Accrued Expenses and Taxes
+230006,2,Liabilities,Account name 122,Accrued Expenses and Taxes
+230009,2,Liabilities,Account name 123,Accrued Expenses and Taxes
+230010,2,Liabilities,Account name 124,Accrued Expenses and Taxes
+230011,2,Liabilities,Account name 125,Accrued Expenses and Taxes
+230012,2,Liabilities,Account name 126,Accrued Expenses and Taxes
+230013,2,Liabilities,Account name 127,Accrued Expenses and Taxes
+230014,2,Liabilities,Account name 128,Accrued Expenses and Taxes
+240001,2,Liabilities,Account name 129,Accrued Expenses and Taxes
+300001,3,Equity,Account name 130,Equity
+310001,3,Equity,Account name 131,Equity
+400001,4,Revenue,Account name 132,Sales Revenue
+400002,4,Revenue,Account name 133,Sales Revenue
+400003,4,Revenue,Account name 134,Sales Revenue
+400004,4,Revenue,Account name 135,Sales Revenue
+400005,4,Revenue,Account name 136,Sales Revenue
+400006,4,Revenue,Account name 137,Sales Revenue
+400007,4,Revenue,Account name 138,Sales Revenue
+400008,4,Revenue,Account name 139,Sales Revenue
+400100,4,Revenue,Account name 140,Sales Revenue
+400101,4,Revenue,Account name 141,Sales Revenue
+410001,4,Revenue,Account name 142,Other Income
+420001,4,Revenue,Account name 143,Other Income
+430001,4,Revenue,Account name 144,Other Income
+440001,4,Revenue,Account name 145,Other Income
+440002,4,Revenue,Account name 146,Other Income
+440003,4,Revenue,Account name 147,Other Income
+440004,4,Revenue,Account name 148,Other Income
+440005,4,Revenue,Account name 149,Other Income
+500001,5,Cost of Goods Sold,Account name 150,Cost of Sales
+500002,5,Cost of Goods Sold,Account name 151,Cost of Sales
+500003,5,Cost of Goods Sold,Account name 152,Cost of Sales
+500004,5,Cost of Goods Sold,Account name 153,Cost of Sales
+500005,5,Cost of Goods Sold,Account name 154,Cost of Sales
+500006,5,Cost of Goods Sold,Account name 155,Cost of Sales
+600000,6,Expenses,Account name 156,Administrative Expenses
+600001,6,Expenses,Account name 157,Administrative Expenses
+600002,6,Expenses,Account name 158,Administrative Expenses
+600003,6,Expenses,Account name 159,Administrative Expenses
+600004,6,Expenses,Account name 160,Administrative Expenses
+600005,6,Expenses,Account name 161,Administrative Expenses
+600006,6,Expenses,Account name 162,Administrative Expenses
+600007,6,Expenses,Account name 163,Administrative Expenses
+600008,6,Expenses,Account name 164,Administrative Expenses
+600009,6,Expenses,Account name 165,Administrative Expenses
+600010,6,Expenses,Account name 166,Administrative Expenses
+600011,6,Expenses,Account name 167,Administrative Expenses
+600012,6,Expenses,Account name 168,Administrative Expenses
+600013,6,Expenses,Account name 169,Administrative Expenses
+600014,6,Expenses,Account name 170,Administrative Expenses
+600015,6,Expenses,Account name 171,Administrative Expenses
+600016,6,Expenses,Account name 172,Administrative Expenses
+600017,6,Expenses,Account name 173,Administrative Expenses
+600018,6,Expenses,Account name 174,Administrative Expenses
+600019,6,Expenses,Account name 175,Administrative Expenses
+600020,6,Expenses,Account name 176,Administrative Expenses
+600021,6,Expenses,Account name 177,Administrative Expenses
+600022,6,Expenses,Account name 178,Depreciation and Amortization
+600023,6,Expenses,Account name 179,Depreciation and Amortization
+600024,6,Expenses,Account name 180,Depreciation and Amortization
+600025,6,Expenses,Account name 181,Depreciation and Amortization
+600026,6,Expenses,Account name 182,Depreciation and Amortization
+600027,6,Expenses,Account name 183,Depreciation and Amortization
+600028,6,Expenses,Account name 184,Depreciation and Amortization
+600029,6,Expenses,Account name 185,Depreciation and Amortization
+600030,6,Expenses,Account name 186,Administrative Expenses
+600031,6,Expenses,Account name 187,Administrative Expenses
+600032,6,Expenses,Account name 188,Administrative Expenses
+600033,6,Expenses,Account name 189,Administrative Expenses
+600034,6,Expenses,Account name 190,Administrative Expenses
+600035,6,Expenses,Account name 191,Administrative Expenses
+600036,6,Expenses,Account name 192,Administrative Expenses
+600037,6,Expenses,Account name 193,Administrative Expenses
+600038,6,Expenses,Account name 194,Administrative Expenses
+600039,6,Expenses,Account name 195,Administrative Expenses
+600040,6,Expenses,Account name 196,Administrative Expenses
+600041,6,Expenses,Account name 197,Administrative Expenses
+600042,6,Expenses,Account name 198,Administrative Expenses
+600043,6,Expenses,Account name 199,Administrative Expenses
+600044,6,Expenses,Account name 200,Administrative Expenses
+600045,6,Expenses,Account name 201,Administrative Expenses
+600046,6,Expenses,Account name 202,Administrative Expenses
+600047,6,Expenses,Account name 203,Other Gains and Losses
+600048,6,Expenses,Account name 204,Administrative Expenses
+600049,6,Expenses,Account name 205,Administrative Expenses
+600050,6,Expenses,Account name 206,Administrative Expenses
+600051,6,Expenses,Account name 207,Administrative Expenses
+600052,6,Expenses,Account name 208,Administrative Expenses
+600053,6,Expenses,Account name 209,Administrative Expenses
+600054,6,Expenses,Account name 210,Administrative Expenses
+600055,6,Expenses,Account name 211,Depreciation and Amortization
+600056,6,Expenses,Account name 212,Administrative Expenses
+600057,6,Expenses,Account name 213,Administrative Expenses
+600058,6,Expenses,Account name 214,Administrative Expenses
+600059,6,Expenses,Account name 215,Other Gains and Losses
+600060,6,Expenses,Account name 216,Administrative Expenses
+600061,6,Expenses,Account name 217,Administrative Expenses
+600062,6,Expenses,Account name 218,Administrative Expenses
+600063,6,Expenses,Account name 219,Administrative Expenses
+600064,6,Expenses,Account name 220,Administrative Expenses
+600065,6,Expenses,Account name 221,Administrative Expenses
+600066,6,Expenses,Account name 222,Administrative Expenses
+600067,6,Expenses,Account name 223,Depreciation and Amortization
+600068,6,Expenses,Account name 224,Administrative Expenses
+600100,6,Expenses,Account name 225,Administrative Expenses
+610100,6,Expenses,Account name 226,Administrative Expenses
+610101,6,Expenses,Account name 227,Administrative Expenses
+610102,6,Expenses,Account name 228,Administrative Expenses
+610103,6,Expenses,Account name 229,Administrative Expenses
+610104,6,Expenses,Account name 230,Administrative Expenses
+610105,6,Expenses,Account name 231,Administrative Expenses
+610106,6,Expenses,Account name 232,Administrative Expenses
+610107,6,Expenses,Account name 233,Administrative Expenses
+610108,6,Expenses,Account name 234,Administrative Expenses
+610109,6,Expenses,Account name 235,Administrative Expenses
+610110,6,Expenses,Account name 236,Administrative Expenses
+610111,6,Expenses,Account name 237,Administrative Expenses
+610113,6,Expenses,Account name 238,Administrative Expenses
+610115,6,Expenses,Account name 239,Administrative Expenses
+610116,6,Expenses,Account name 240,Administrative Expenses
+610117,6,Expenses,Account name 241,Administrative Expenses
+610119,6,Expenses,Account name 242,Administrative Expenses
+610120,6,Expenses,Account name 243,Administrative Expenses
+610122,6,Expenses,Account name 244,Administrative Expenses
+610124,6,Expenses,Account name 245,Administrative Expenses
+610125,6,Expenses,Account name 246,Administrative Expenses
+610126,6,Expenses,Account name 247,Administrative Expenses
+610200,6,Expenses,Account name 248,Other Gains and Losses
+620000,6,Expenses,Account name 249,Taxes and Contributions
+620001,6,Expenses,Account name 250,Taxes and Contributions
+620002,6,Expenses,Account name 251,Taxes and Contributions
+630000,6,Expenses,Account name 252,Taxes and Contributions
+640000,6,Expenses,Account name 253,Taxes and Contributions
+640001,6,Expenses,Account name 254,Interest Expenses
+650000,6,Expenses,Account name 255,Other Expenses
